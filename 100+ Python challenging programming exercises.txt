@@ -559,8 +559,23 @@ def putNumbers(n):
         if j%7==0:
             yield j
 
-for i in reverse(100):
+for i in putNumbers(100):
     print i
+
+#In this question there is mention to use class. i think this is the best solution.
+
+class DivisibleBySeven:
+    def __init__(self, n):
+        self.n = n
+
+    def generate(self):
+        for i in range(0, self.n, 7):
+            yield i
+
+obj = DivisibleBySeven(100)
+
+for num in obj.generate():
+    print(num)
 #----------------------------------------#
 
 #----------------------------------------#
